@@ -1,0 +1,14 @@
+MOV AX, b
+ADD AX, c
+MOV a, AX
+MOV AX, a
+SUB AX, b
+MOV s, AX
+MOV AX, a
+MUL AX, 5
+MOV a, AX
+MOV AX, t1
+DIV AX, s
+MOV f, AX
+MOV AX, a
+MOV t1, AX

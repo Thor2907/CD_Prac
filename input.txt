@@ -1,0 +1,5 @@
+a = b + c
+s = a - b 
+a = a * 5
+f = t1 / s
+t1 = a
